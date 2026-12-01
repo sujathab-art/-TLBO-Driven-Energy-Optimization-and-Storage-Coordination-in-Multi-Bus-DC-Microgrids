@@ -58,4 +58,4 @@ Contains MATLAB script/function  used for implementation and analysis of the pro
 5. Observe the corresponding simulation results and waveforms.
 
 # For more info, Contact:
-sujatha.b@bvrithyderabad.edu.in
+sujatha.b@bvrithyderabad.edu.in,sujathareddy4311@gmail.com
