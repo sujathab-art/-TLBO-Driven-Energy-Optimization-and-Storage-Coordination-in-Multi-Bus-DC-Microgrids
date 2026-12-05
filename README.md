@@ -64,4 +64,5 @@ https://drive.google.com/file/d/1rbzazbjZu-uPzMpMHvzSxihVqDqUIz3a/view?usp=drive
 
 
 # For more info, Contact:
-sujatha.b@bvrithyderabad.edu.in,sujathareddy4311@gmail.com
+sujatha.b@bvrithyderabad.edu.in
+sujathareddy4311@gmail.com
